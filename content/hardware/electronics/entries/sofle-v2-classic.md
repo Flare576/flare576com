@@ -1,6 +1,6 @@
 ---
 title: "Sofle V2 (Classic)"
-date: Thr Dec 09 13:39:00 PM CST 2021
+date: Thr Dec 09 01:39:00 PM CST 2021
 published: true
 description: "The Original Story"
 goal: N/A
